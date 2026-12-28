@@ -1,16 +1,8 @@
-# React + Vite
+# Full Stack Open: Part 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This directory contains two React/Vite apps for Part 2:
 
-Currently, two official plugins are available:
+- The app in this directory covers section 2a, exercises 2.1–2.5 (course information).
+- `2b-phonebook/` is the Phonebook app, introduced in section 2b (exercises 2.6–2.10) and continued in section 2c (getting data from the server) and section 2d (altering data on the server). Keep extending that app in the same folder.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Run `npm install` and `npm run dev` from the directory of the app you want to start.
